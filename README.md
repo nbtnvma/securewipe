@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/nbtnvma/securewipe/releases/latest"><b>⬇ Tải bản mới nhất / Download the latest release</b></a>
   &nbsp;·&nbsp;
-  <a href="https://app.nvma.site/securewipe/">app.nvma.site/securewipe</a>
+  <a href="https://securewipe.nvma.site/">securewipe.nvma.site</a>
 </p>
 
 ---
@@ -64,7 +64,7 @@ xattr -dr com.apple.quarantine /path/to/SecureWipe.app
 
 ## Hỗ trợ / Support
 
-- Trang giới thiệu / Website: https://app.nvma.site/securewipe/
+- Trang giới thiệu / Website: https://securewipe.nvma.site/
 - Telegram: https://t.me/NVMAsite
 - Báo lỗi / Bug reports: [Issues](https://github.com/nbtnvma/securewipe/issues)
 
